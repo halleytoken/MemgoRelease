@@ -1,0 +1,5 @@
+*.pkg binary
+*.zip binary
+*.md text eol=lf
+*.txt -text
+SHA256SUMS text eol=lf
