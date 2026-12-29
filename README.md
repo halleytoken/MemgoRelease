@@ -1,8 +1,8 @@
 # MemGo 固件下载
 
-**[下载 V215 USB 升级包（ZIP）](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V215/MemGo-V215-OTA.zip)**　·　[查看更新说明与升级步骤](V215/README.md)
+**[下载 V217 USB 升级包（ZIP）](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V217/MemGo-V217-OTA.zip)**　·　[查看更新说明](V217/更新说明.md)　·　[查看升级步骤](V217/README.md#usb-升级步骤)
 
-> V215 两秒红闪版仅供有人值守的开发台架使用。已安装早期 V215 的设备，请按[包 ID](V215/README.md#固件校验)区分版本。
+> V217 仅供有人值守的开发台架使用。自动深睡后，短按电源键闪一次白灯。主动关机后短按保持灭灯。
 
 适用于 MemGo BK7259 测试设备。请使用 Windows 版 MemGo PC Demo 0.3.20，解压后在「固件升级」中加载 `.pkg` 文件。升级前请先备份重要录音。
 
@@ -12,6 +12,7 @@
 
 | 版本 | 发布日期 | 主要变化 | 下载与校验 |
 | --- | --- | --- | --- |
+| [V217](V217/README.md) · 开发测试版 | 2026-12-29 | [自动深睡后短按电源键闪白灯](V217/更新说明.md) · 长按开机提前亮白灯，松手且刷屏完成后空闲 15 秒再休眠 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V217/MemGo-V217-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V217/memgo-dev-217.pkg) · [SHA-256](V217/SHA256SUMS) |
 | [V215](V215/README.md) · 开发测试版 | 2026-12-29 | [录音红灯每 2 秒短闪一次](V215/更新说明.md) · 空闲 15 秒深睡、开机短振、接电白灯、新头像和单文件记忆库 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V215/MemGo-V215-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V215/memgo-dev-215.pkg) · [SHA-256](V215/SHA256SUMS) |
 | [V212](V212/README.md) · 开发测试版 | 2026-12-29 | [恢复三种深睡唤醒方式](V212/更新说明.md) · 电源键开机、录音键直录、插入 USB 自动开机 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V212/MemGo-V212-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V212/memgo-dev-212.pkg) · [SHA-256](V212/SHA256SUMS) |
 | [V211](V211/README.md) · 开发测试版 | 2026-12-28 | 更新工牌背景、待办圆角和资料标题，放大邮箱文字，恢复录音振动及红灯提示 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V211/MemGo-V211-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V211/memgo-dev-211.pkg) · [SHA-256](V211/SHA256SUMS) |
