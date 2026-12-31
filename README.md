@@ -1,10 +1,10 @@
 # MemGo 固件下载
 
-**[下载 V234 USB 升级包（ZIP）](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V234/MemGo-V234-OTA.zip)**　·　[查看更新说明](V234/更新说明.md)　·　[查看升级步骤](V234/README.md#usb-升级步骤)
+**[下载 V236 USB 升级包（ZIP）](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V236/MemGo-V236-OTA.zip)**　·　[查看更新说明](V236/更新说明.md)　·　[查看升级步骤](V236/README.md#usb-升级步骤)
 
-> V234 仅供有人值守的开发台架使用。工牌个人资料按行数调整间距，电量百分比与电池图标居中对齐。
+> V236 仅供有人值守的开发台架使用。整库下发时可指定工牌显示的记忆变动数，也可留空由设备比对。
 
-适用于 MemGo BK7259 测试设备。请先备份重要录音、记忆库和待办。解压 ZIP 后，使用 Windows 版 MemGo PC Demo 0.3.28，在「固件升级」中选择「BK 固件升级（PKG）」加载签名固件。
+适用于 MemGo BK7259 测试设备。请先备份重要录音、记忆库和待办。解压 ZIP 后，在 Windows 版 MemGo PC Demo 0.3.31 的「固件升级」中选择「BK 固件升级（PKG）」，加载对应版本的签名固件。
 
 ## 版本记录
 
@@ -12,6 +12,7 @@
 
 | 版本 | 发布日期 | 主要变化 | 下载与校验 |
 | --- | --- | --- | --- |
+| [V236](V236/README.md) · 开发测试版 | 2026-12-31 | [整库下发时指定记忆变动数](V236/更新说明.md) · 支持填 0 或留空自动比对，更新至 SDK 0.8.13 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V236/MemGo-V236-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V236/memgo-dev-236.pkg) · [SHA-256](V236/SHA256SUMS) |
 | [V234](V234/README.md) · 开发测试版 | 2026-12-30 | [个人资料间距和电量对齐](V234/更新说明.md) · 记忆变动数、独立待办、录音红色呼吸灯 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V234/MemGo-V234-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V234/memgo-dev-234.pkg) · [SHA-256](V234/SHA256SUMS) |
 | [V217](V217/README.md) · 开发测试版 | 2026-12-29 | [自动深睡后短按电源键闪白灯](V217/更新说明.md) · 长按开机提前亮白灯，松手且刷屏完成后空闲 15 秒再休眠 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V217/MemGo-V217-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V217/memgo-dev-217.pkg) · [SHA-256](V217/SHA256SUMS) |
 | [V215](V215/README.md) · 开发测试版 | 2026-12-29 | [录音红灯每 2 秒短闪一次](V215/更新说明.md) · 空闲 15 秒深睡、开机短振、接电白灯、新头像和单文件记忆库 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V215/MemGo-V215-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V215/memgo-dev-215.pkg) · [SHA-256](V215/SHA256SUMS) |
