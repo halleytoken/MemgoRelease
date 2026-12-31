@@ -1,8 +1,8 @@
 # MemGo 固件下载
 
-**[下载 V236 USB 升级包（ZIP）](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V236/MemGo-V236-OTA.zip)**　·　[查看更新说明](V236/更新说明.md)　·　[查看升级步骤](V236/README.md#usb-升级步骤)
+**[下载 V237 USB 升级包（ZIP）](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V237/MemGo-V237-OTA.zip)**　·　[查看更新说明](V237/更新说明.md)　·　[查看升级步骤](V237/README.md#usb-升级步骤)
 
-> V236 仅供有人值守的开发台架使用。整库下发时可指定工牌显示的记忆变动数，也可留空由设备比对。
+> V237 仅供有人值守的开发台架使用。兼容的 V27 记忆库支持增量写入。整库覆盖前，请先回读并合并设备上的修改。
 
 适用于 MemGo BK7259 测试设备。请先备份重要录音、记忆库和待办。解压 ZIP 后，在 Windows 版 MemGo PC Demo 0.3.31 的「固件升级」中选择「BK 固件升级（PKG）」，加载对应版本的签名固件。
 
@@ -12,6 +12,7 @@
 
 | 版本 | 发布日期 | 主要变化 | 下载与校验 |
 | --- | --- | --- | --- |
+| [V237](V237/README.md) · 开发测试版 | 2026-12-31 | [V27 记忆库增量增删改](V237/更新说明.md) · 同一笔事务按记忆 ID 去重，保留 V236 整库计数规则 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V237/MemGo-V237-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V237/memgo-dev-237.pkg) · [SHA-256](V237/SHA256SUMS) |
 | [V236](V236/README.md) · 开发测试版 | 2026-12-31 | [整库下发时指定记忆变动数](V236/更新说明.md) · 支持填 0 或留空自动比对，更新至 SDK 0.8.13 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V236/MemGo-V236-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V236/memgo-dev-236.pkg) · [SHA-256](V236/SHA256SUMS) |
 | [V234](V234/README.md) · 开发测试版 | 2026-12-30 | [个人资料间距和电量对齐](V234/更新说明.md) · 记忆变动数、独立待办、录音红色呼吸灯 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V234/MemGo-V234-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V234/memgo-dev-234.pkg) · [SHA-256](V234/SHA256SUMS) |
 | [V217](V217/README.md) · 开发测试版 | 2026-12-29 | [自动深睡后短按电源键闪白灯](V217/更新说明.md) · 长按开机提前亮白灯，松手且刷屏完成后空闲 15 秒再休眠 | [ZIP](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V217/MemGo-V217-OTA.zip) · [PKG](https://github.com/halleytoken/MemgoRelease/raw/refs/heads/main/V217/memgo-dev-217.pkg) · [SHA-256](V217/SHA256SUMS) |
